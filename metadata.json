@@ -1,0 +1,8 @@
+{
+  "name": "Astro Sharwan – Celebrity Award-Winning Vedic Astrologer",
+  "description": "India's No. 1 Celebrity Award-Winning Astrologer Sharwan Joshi. Trusted for 20,000+ consultations in love problem solutions, lost love recovery, inter-caste love marriage, family harmony, and business astrology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
